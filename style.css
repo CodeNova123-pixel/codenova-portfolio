@@ -715,6 +715,79 @@ header {
     font-family: inherit;
 }
 
+/* Contact Form Dropdown */
+.contact-form select {
+    width: 100%;
+    padding: 15px 18px;
+    margin-bottom: 18px;
+
+    background: #111C2E;
+    color: #ffffff;
+
+    border: 1px solid #26364D;
+    border-radius: 8px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Dropdown Hover */
+.contact-form select:hover {
+    border-color: #3B82F6;
+}
+
+/* Dropdown Focus */
+.contact-form select:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Dropdown Options */
+.contact-form select option {
+    background: #0B1220;
+    color: #ffffff;
+    padding: 12px;
+}
+
+/* Placeholder Option */
+.contact-form select:invalid {
+    color: #94A3B8;
+}
+
+/* Form Submission Feedback */
+.form-status {
+    margin-top: 15px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: none;
+    line-height: 1.5;
+}
+
+.form-status.success {
+    display: block;
+    color: #22C55E;
+    background: rgba(34, 197, 94, 0.10);
+    border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.form-status.error {
+    display: block;
+    color: #EF4444;
+    background: rgba(239, 68, 68, 0.10);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.contact-form button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
 
 /* Footer */
 
@@ -809,5 +882,225 @@ header {
     .footer-bottom {
         flex-direction: column;
         text-align: center;
+    }
+}
+
+
+/* =========================
+   HOW WE WORK SECTION
+========================= */
+
+.process {
+    padding: 100px 8%;
+    background: #0B1220;
+}
+
+.process-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.process-card {
+    position: relative;
+    padding: 35px 25px;
+    background: #111C2E;
+    border: 1px solid #26364D;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    border-color: #3B82F6;
+    box-shadow: 0 12px 30px rgba(59, 130, 246, 0.12);
+}
+
+.process-number {
+    color: #3B82F6;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.process-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.process-card h3 {
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.process-card p {
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 992px) {
+    .process-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .process {
+        padding: 70px 5%;
+    }
+
+    .process-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .process-card {
+        padding: 30px 22px;
+    }
+}
+
+/* =========================
+   PRICING SECTION
+========================= */
+
+.pricing {
+    padding: 100px 8%;
+    background: #0B1220;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 950px;
+    margin: 55px auto 25px;
+}
+
+.pricing-card {
+    position: relative;
+    background: #111C2E;
+    border: 1px solid #26364D;
+    border-radius: 16px;
+    padding: 35px;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    border-color: #3B82F6;
+    box-shadow: 0 15px 35px rgba(59, 130, 246, 0.12);
+}
+
+.featured-pricing {
+    border: 1px solid #3B82F6;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -14px;
+    right: 25px;
+    background: #3B82F6;
+    color: #ffffff;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.pricing-label {
+    color: #60A5FA;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.pricing-header h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin: 15px 0 10px;
+}
+
+.pricing-header p {
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.pricing-price {
+    margin: 30px 0;
+    padding: 22px 0;
+    border-top: 1px solid #26364D;
+    border-bottom: 1px solid #26364D;
+}
+
+.pricing-price h2 {
+    color: #60A5FA;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.pricing-price span {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.pricing-price p {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.pricing-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.pricing-features p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.pricing-btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+}
+
+.pricing-note {
+    color: #94A3B8;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 30px auto 0;
+}
+
+/* Responsive Pricing */
+
+@media (max-width: 768px) {
+    .pricing {
+        padding: 75px 5%;
+    }
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .pricing-card {
+        padding: 30px 24px;
+    }
+
+    .pricing-price h2 {
+        font-size: 27px;
     }
 }
